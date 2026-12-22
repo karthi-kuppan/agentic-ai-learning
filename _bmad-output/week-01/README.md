@@ -1,6 +1,12 @@
-# Week 1: Foundations (6-8 hours)
+# Week 1: Foundations (two weeks, about 4 hours of core work each)
 
-Skim any Python basics you already know.
+Do [week 0](../week-00/README.md) first. It covers setup and Lab 1.
+Skip the guide's "Deep dive" the first time through.
+
+| Week | Do |
+|---|---|
+| 1A | Reading, guide lessons 1-3, Lab 2 |
+| 1B | Lab 3, Lab 4, lesson 4, notes, ADR, exercises, self-check |
 
 ## Read (2 h)
 - Anthropic, "Building effective agents": https://www.anthropic.com/research/building-effective-agents

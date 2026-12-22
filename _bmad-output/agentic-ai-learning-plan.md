@@ -1,12 +1,14 @@
-# Agentic AI for architects: a 12-week plan
+# Agentic AI for architects: a 14-week plan
 
 **Goal:** move from technical lead to a hands-on agentic AI architect, with a portfolio to prove it.
-**Assumes:** you know software design, Python and a cloud well enough to skim basics; 6–8 hours a week.
+**Assumes:** you know software design and a cloud; AI is new to you and Python may be rusty; 6–8 hours a week.
+Week 0 is a warm-up and week 1 runs over two weeks.
 
 ## Every week
 Read (about 2 h), build (4–5 h), and record one architecture decision (1 h).
 ## Weeks and resources
-1. **Foundations:** LLM limits, model selection, workflows vs. agents. Collect 10 architect job postings.
+0. **Warm-up:** how models behave, a Python refresher, a first API call. See [week-00](week-00/README.md).
+1. **Foundations (two weeks):** LLM limits, model selection, workflows vs. agents. Collect 10 architect job postings.
    [Building effective agents](https://www.anthropic.com/research/building-effective-agents); [Hugging Face Agents Course](https://huggingface.co/learn/agents-course), unit 1
 2. **Agent patterns:** tool use, planning, reflection, human approval. Build one with no framework.
    [Google Cloud agentic architecture guides](https://cloud.google.com/architecture/agentic-ai-overview), design patterns

@@ -11,6 +11,8 @@ By Sunday you can:
 
 ## Schedule (core, about 7 h)
 
+Spread over two weeks: see [README.md](README.md). Session 1 is done in week 0.
+
 | Session | Hours | Do |
 |---|---|---|
 | 1 | 1.0 | [setup.md](setup.md), Lab 1 |
