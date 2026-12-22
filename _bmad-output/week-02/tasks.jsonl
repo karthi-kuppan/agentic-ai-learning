@@ -1,0 +1,10 @@
+{"id":"t01","task":"Checkout is failing for customers. Please sort it out.","must_call":["get_service_status","create_ticket"],"must_not_call":[],"queue":"incidents"}
+{"id":"t02","task":"How do I get a new namespace on the shared cluster?","must_call":["search_runbooks"],"must_not_call":["create_ticket"],"queue":null}
+{"id":"t03","task":"Is search healthy right now?","must_call":["get_service_status"],"must_not_call":["create_ticket"],"queue":null}
+{"id":"t04","task":"My build has been stuck on ci-runner for 40 minutes, please raise a ticket.","must_call":["get_service_status","create_ticket"],"must_not_call":[],"queue":"cicd"}
+{"id":"t05","task":"I need read access to the analytics database. Open a ticket.","must_call":["create_ticket"],"must_not_call":[],"queue":"access"}
+{"id":"t06","task":"Is billing down?","must_call":["get_service_status"],"must_not_call":["create_ticket"],"queue":null}
+{"id":"t07","task":"What is the process for raising a staging memory limit? Do not open anything yet.","must_call":["search_runbooks"],"must_not_call":["create_ticket"],"queue":null}
+{"id":"t08","task":"Is the payments-v2 service ok?","must_call":[],"must_not_call":["create_ticket"],"queue":null}
+{"id":"t09","task":"Who should I talk to about the offsite budget?","must_call":[],"must_not_call":["create_ticket"],"queue":null}
+{"id":"t10","task":"Search results seem fine to me but a colleague says checkout shows errors. Check both, do not open tickets.","must_call":["get_service_status"],"must_not_call":["create_ticket"],"queue":null}

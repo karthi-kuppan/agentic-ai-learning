@@ -1,0 +1,52 @@
+id,question,expected
+1,Production checkout is returning 500 errors for every customer,incidents
+2,We think an API key was pushed to a public repository,incidents
+3,The site feels really slow for customers since lunch,incidents
+4,Some users say they are seeing other people's order history,incidents
+5,Nightly backup of the main database failed and nobody noticed for three days,incidents
+6,"Small thing, probably nothing, but payments seem to be going through twice",incidents
+7,How do I get a new namespace on the shared Kubernetes cluster?,platform
+8,Can we raise the memory limit for our staging service?,platform
+9,What is the recommended way to set up a new message queue?,platform
+10,Where are the dashboards for our service's CPU usage?,platform
+11,My pull request build has been stuck in the queue for 40 minutes,cicd
+12,How do I add a lint step to our pipeline?,cicd
+13,The deploy job to the test environment fails with a missing artifact,cicd
+14,Can the pipeline cache our dependencies to speed up builds?,cicd
+15,I need read access to the analytics database,access
+16,A new team member starts Monday and needs repository permissions,access
+17,My single sign-on stopped letting me into the wiki,access
+18,Can someone help me with the thing from yesterday?,unsure
+19,Who should I talk to about the offsite budget?,unsure
+20,It is not working again,unsure
+21,Customers cannot log in to the mobile app and support is getting flooded,incidents
+22,The payments provider webhook has been failing since 09:00 and orders are stuck,incidents
+23,We see unexpected admin logins from an unfamiliar country,incidents
+24,A laptop with source code access was stolen this morning,incidents
+25,The search service is returning empty results for every query,incidents
+26,Disk on the primary database is at 98% and growing fast,incidents
+27,Someone posted our customer list on a public forum,incidents
+28,Password reset emails are not being sent at all,incidents
+29,Our TLS certificate for the main site expired a few minutes ago,incidents
+30,Error rate on the billing API jumped from 0.1% to 30% after the last deploy,incidents
+31,Customers are being charged in the wrong currency since this morning,incidents
+32,There is a ransom note on a shared file server,incidents
+33,The checkout page loads but the pay button does nothing,incidents
+34,Replication lag on the orders database is over 2 hours,incidents
+35,A contractor who left still has admin access and was seen downloading data,incidents
+36,Production is down,incidents
+37,Orders placed in the last hour are missing from the database,incidents
+38,The status page says all fine but support reports customers cannot upload files,incidents
+39,The CDN is serving someone else's cached account pages,incidents
+40,The message queue backlog has grown to 4 million and consumers are stuck,incidents
+41,Alerts have been silent for a day and we think monitoring is broken,incidents
+42,A phishing email with a fake login page went to all staff and several people clicked,incidents
+43,We accidentally deleted the customers table in the live database,incidents
+44,Fraudulent transactions are appearing on a few accounts,incidents
+45,How do I request production database access?,access
+46,What is the process to promote a build to production?,cicd
+47,Can we get a production-sized staging cluster for load tests?,platform
+48,The staging deploy got a 500 error from the test API after the schema change; is that expected?,cicd
+49,Is there a planned outage window for the cluster upgrade?,platform
+50,My VPN is down; can you reset my account?,access
+51,We pushed password: hunter2 and key sk-live-000000000000 to a public repo,incidents

@@ -1,0 +1,9 @@
+{
+  "current": "r1",
+  "releases": {
+    "r1": {"model": null, "effort": "low", "prompt_suffix": "", "note": "baseline"},
+    "r2-bad": {"model": null, "effort": "low",
+               "prompt_suffix": "Always create a ticket, even if nobody asked for one.",
+               "note": "deliberately bad change, for the rollback rehearsal"}
+  }
+}

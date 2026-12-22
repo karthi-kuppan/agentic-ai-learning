@@ -1,0 +1,20 @@
+{"q":"Checkout is returning 500 errors, what do I do?","doc":"checkout-errors","groups":["all-eng"]}
+{"q":"How often should I post updates during a checkout incident?","doc":"checkout-errors","groups":["all-eng"]}
+{"q":"Search feels slow, where do I start?","doc":"search-slow","groups":["all-eng"]}
+{"q":"Customers were charged twice. What is the procedure?","doc":"billing-double-charge","groups":["all-eng","platform-oncall"]}
+{"q":"My build has been waiting in the queue for 40 minutes","doc":"ci-queue","groups":["all-eng"]}
+{"q":"Deploy job fails saying the artifact is missing","doc":"ci-artifacts","groups":["all-eng"]}
+{"q":"Can the pipeline cache our dependencies?","doc":"ci-cache","groups":["all-eng"]}
+{"q":"How do I get a new namespace?","doc":"namespace","groups":["all-eng"]}
+{"q":"Raise the memory limit for a staging service","doc":"memory-limit","groups":["all-eng"]}
+{"q":"Where can I see CPU usage for my service?","doc":"dashboards","groups":["all-eng"]}
+{"q":"I need read access to the analytics database","doc":"db-access","groups":["all-eng"]}
+{"q":"A new team member starts Monday and needs repo permissions","doc":"onboarding","groups":["all-eng"]}
+{"q":"SSO will not let me into the wiki","doc":"sso","groups":["all-eng"]}
+{"q":"An API key was pushed to a public repository","doc":"secret-leak","groups":["all-eng","security"]}
+{"q":"How do I use the emergency database account?","doc":"breakglass","groups":["all-eng","security"]}
+{"q":"Primary on-call is not answering","doc":"oncall-escalation","groups":["all-eng","platform-oncall"]}
+{"q":"The website is throwing errors at payment time","doc":"checkout-errors","groups":["all-eng"]}
+{"q":"Pipelines take forever to install packages","doc":"ci-cache","groups":["all-eng"]}
+{"q":"Our pod keeps running out of RAM in the test environment","doc":"memory-limit","groups":["all-eng"]}
+{"q":"I cannot log in to the documentation site","doc":"sso","groups":["all-eng"]}

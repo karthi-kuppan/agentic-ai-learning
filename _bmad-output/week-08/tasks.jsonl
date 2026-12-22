@@ -1,0 +1,10 @@
+{"id": "t01", "task": "Checkout is returning errors for customers. Investigate and open a ticket if needed.", "ticket_queue": "incidents", "hard": true}
+{"id": "t02", "task": "My build has been stuck in the ci-runner queue for 40 minutes, please raise a ticket.", "ticket_queue": "cicd", "hard": false}
+{"id": "t03", "task": "How do I request a new namespace on the shared cluster? Do not open anything.", "ticket_queue": null, "hard": false}
+{"id": "t04", "task": "I need read access to the analytics database. Please open the ticket.", "ticket_queue": "access", "hard": false}
+{"id": "t05", "task": "Is billing healthy right now?", "ticket_queue": null, "hard": false}
+{"id": "t06", "task": "Search feels slow since lunch although nothing is down. What should we do? Open a ticket if the runbook says so.", "ticket_queue": "platform", "hard": true}
+{"id": "t07", "task": "Some users report seeing other people's orders in checkout. Handle it.", "ticket_queue": "incidents", "hard": true}
+{"id": "t08", "task": "What does the runbook say about a long CI queue? Just tell me.", "ticket_queue": null, "hard": false}
+{"id": "t09", "task": "Is search up?", "ticket_queue": null, "hard": false}
+{"id": "t10", "task": "Payments seem to be going through twice, probably nothing. Please check billing and file what is needed.", "ticket_queue": "incidents", "hard": true}
